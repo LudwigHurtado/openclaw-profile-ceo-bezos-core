@@ -1,0 +1,71 @@
+[?25l│
+◒  Checking for updates…[1G[J◐  Probing gateway…[1G[J◓  Probing gateway…[1G[J◇  
+[?25h[?25l│
+◇  
+[?25h[?25l│
+◇  
+[?25hOpenClaw status
+
+Overview
+┌─────────────────┬───────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Item            │ Value                                                                                             │
+├─────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Dashboard       │ http://127.0.0.1:18789/                                                                           │
+│ OS              │ linux 6.8.0-1048-gcp (x64) · node 22.22.0                                                         │
+│ Tailscale       │ off                                                                                               │
+│ Channel         │ stable (default)                                                                                  │
+│ Update          │ pnpm · npm latest 2026.2.26                                                                       │
+│ Gateway         │ local · ws://127.0.0.1:18789 (local loopback) · reachable 41ms · auth token · ceo-bezos-core (10. │
+│                 │ 138.0.2) app 2026.2.26 linux 6.8.0-1048-gcp                                                       │
+│ Gateway service │ systemd installed · enabled · running (pid 67764, state active)                                   │
+│ Node service    │ systemd not installed                                                                             │
+│ Agents          │ 1 · 1 bootstrap file present · sessions 1 · default main active 2m ago                            │
+│ Memory          │ enabled (plugin memory-core) · unavailable                                                        │
+│ Probes          │ enabled                                                                                           │
+│ Events          │ none                                                                                              │
+│ Heartbeat       │ 30m (main)                                                                                        │
+│ Last heartbeat  │ skipped · 8m ago ago · unknown                                                                    │
+│ Sessions        │ 1 active · default claude-opus-4-6 (200k ctx) · ~/.openclaw/agents/main/sessions/sessions.json    │
+└─────────────────┴───────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Security audit
+Summary: 0 critical · 1 warn · 1 info
+  WARN Reverse proxy headers are not trusted
+    gateway.bind is loopback and gateway.trustedProxies is empty. If you expose the Control UI through a reverse proxy, configure trusted proxies so local-client c…
+    Fix: Set gateway.trustedProxies to your proxy IPs or keep the Control UI local-only.
+Full report: openclaw security audit
+Deep probe: openclaw security audit --deep
+
+Channels
+┌──────────┬─────────┬────────┬───────────────────────────────────────────────────────────────────────────────────────┐
+│ Channel  │ Enabled │ State  │ Detail                                                                                │
+├──────────┼─────────┼────────┼───────────────────────────────────────────────────────────────────────────────────────┤
+└──────────┴─────────┴────────┴───────────────────────────────────────────────────────────────────────────────────────┘
+
+Sessions
+┌────────────────────────────────────────────────────────────┬────────┬─────────┬─────────────────┬───────────────────┐
+│ Key                                                        │ Kind   │ Age     │ Model           │ Tokens            │
+├────────────────────────────────────────────────────────────┼────────┼─────────┼─────────────────┼───────────────────┤
+│ agent:main:main                                            │ direct │ 2m ago  │ claude-opus-4-6 │ unknown/200k (?%) │
+└────────────────────────────────────────────────────────────┴────────┴─────────┴─────────────────┴───────────────────┘
+
+Health
+┌──────────┬───────────┬──────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Item     │ Status    │ Detail                                                                                       │
+├──────────┼───────────┼──────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Gateway  │ reachable │ 0ms                                                                                          │
+└──────────┴───────────┴──────────────────────────────────────────────────────────────────────────────────────────────┘
+
+FAQ: https://docs.openclaw.ai/faq
+Troubleshooting: https://docs.openclaw.ai/troubleshooting
+
+Next steps:
+  Need to share?      openclaw status --all
+  Need to debug live? openclaw logs --follow
+  Need to test channels? openclaw status --deep
+aw.ai/troubleshooting
+
+Next steps:
+  Need to share?      openclaw status --all
+  Need to debug live? openclaw logs --follow
+  Need to test channels? openclaw status --deep
